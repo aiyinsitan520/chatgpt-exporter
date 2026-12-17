@@ -1,3 +1,7 @@
+> **[Folder Edition · 保存到本地文件夹](./folder-edition/)**　[安装 ChatGPT 版](https://github.com/aiyinsitan520/chatgpt-exporter/releases/download/folder-v2.44.0.7/ChatGPT-Folder-2.44.0.7.user.js) · [使用说明](./folder-edition/使用说明.md)
+>
+> 这是个人维护的文件夹版，支持多轮问答、常用文件夹、自动保存和按项目或日期批量导出。下方为上游项目说明。
+
 <h1 align="center">ChatGPT Exporter</h1>
 
 <div align="center">

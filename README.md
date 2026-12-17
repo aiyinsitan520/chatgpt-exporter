@@ -1,3 +1,7 @@
+> **[Folder Edition · 本地文件夹版](./folder-edition/)** · [Install ChatGPT Folder Edition](https://github.com/aiyinsitan520/chatgpt-exporter/releases/download/folder-v2.44.0.7/ChatGPT-Folder-2.44.0.7.user.js) · [中文指南](./folder-edition/使用说明.md)
+>
+> This fork adds local folders, optional autosave and incremental exports by project and date. The upstream documentation follows.
+
 <h1 align="center">ChatGPT Exporter</h1>
 
 <div align="center">
